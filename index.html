@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayush Kumar Singh — AI Engineer, Builder, Founder</title>
+  <meta name="description" content="Portfolio of Ayush Kumar Singh. AI Engineer, Full-Stack Builder, and Startup Founder. Building technology that scales — from idea to infrastructure.">
+  <meta name="author" content="Ayush Kumar Singh">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ayush Kumar Singh — AI Engineer, Builder, Founder">
+  <meta property="og:description" content="Building technology that scales — from idea to infrastructure. AI/ML student, full-stack engineer, and startup founder.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ayush Kumar Singh — AI Engineer, Builder, Founder">
+  <meta name="twitter:description" content="Building technology that scales — from idea to infrastructure.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ayush Kumar Singh",
+    "jobTitle": "AI Engineer & Full-Stack Developer",
+    "description": "First-year AI/ML student building scalable technology products, startups, and AI systems.",
+    "url": "https://ayushkumarsingh.dev",
+    "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Full-Stack Development", "Startup Building", "Distributed Systems"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Noise texture overlay -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="logo" aria-label="Ayush Kumar Singh — Home">AKS</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme">
+          <span class="toggle-icon">☀</span>
+        </button>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <button class="theme-toggle" id="theme-toggle-mobile" aria-label="Toggle light/dark theme">
+      <span class="toggle-icon">☀</span>
+    </button>
+  </div>
+
+  <!-- ============================================================
+       HERO / BOOT SEQUENCE
+       ============================================================ -->
+  <section id="hero">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+    <!-- Boot overlay (typed sequence) -->
+    <div class="boot-overlay" id="boot-overlay">
+      <div class="container">
+        <div class="boot-line" data-delay="200">> <span class="cmd">SYS.INIT</span> .............. <span class="ok">[OK]</span></div>
+        <div class="boot-line" data-delay="500">> <span class="cmd">LOAD MODULES</span> .......... <span class="ok">[OK]</span></div>
+        <div class="boot-line" data-delay="800">> <span class="cmd">IDENTITY</span>: <span class="val">Ayush Kumar Singh</span></div>
+        <div class="boot-line" data-delay="1100">> <span class="cmd">ROLE</span>: <span class="val">AI Engineer · Full-Stack Builder · Founder</span></div>
+        <div class="boot-line" data-delay="1400">> <span class="cmd">LOCATION</span>: <span class="val">India</span></div>
+        <div class="boot-line" data-delay="1700">> <span class="cmd">STATUS</span>: <span class="ok">READY</span></div>
+      </div>
+    </div>
+
+    <!-- Actual hero content -->
+    <div class="container">
+      <div class="hero-content" id="hero-content">
+        <h1 class="hero-heading">
+          <span class="line"><span>I build systems</span></span>
+          <span class="line"><span>that think, scale,</span></span>
+          <span class="line"><span>and ship.</span></span>
+        </h1>
+        <p class="hero-sub">Ayush Kumar Singh — AI/ML Student &amp; Startup Builder</p>
+        <div class="hero-tags">
+          <span class="hero-tag">Artificial Intelligence</span>
+          <span class="hero-tag">Full-Stack</span>
+          <span class="hero-tag">Distributed Systems</span>
+          <span class="hero-tag">Startups</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" id="scroll-cue">
+      <span>Scroll</span>
+      <div class="arrow"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Who I am</span>
+        <h2>A first-year student building like a ten-year veteran.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="reveal">
+          <p class="about-statement">
+            I'm a B.Tech student specializing in <em>AI &amp; Machine Learning</em>, 
+            but my interests don't end at coursework. I build full-stack platforms, 
+            lead entrepreneurship initiatives, compete in hackathons, and design systems 
+            that are meant to <em>scale and ship</em> — not just sit in a repo.
+          </p>
+          <p class="about-statement" style="margin-top: 24px; font-size: clamp(16px, 2vw, 22px); color: var(--text-2);">
+            My long-term goal is to build technology companies — not just write code. 
+            I think in terms of scalability, product-market fit, and technical defensibility.
+          </p>
+        </div>
+
+        <div class="about-details reveal-stagger">
+          <div class="detail-card reveal">
+            <div class="label">Education</div>
+            <div class="value">B.Tech — AI &amp; Machine Learning</div>
+            <div class="sub">Dr. A.P.J. Abdul Kalam Technical University</div>
+          </div>
+          <div class="detail-card reveal">
+            <div class="label">Institution</div>
+            <div class="value">Mirai School of Technology</div>
+            <div class="sub">Ghaziabad, Uttar Pradesh</div>
+          </div>
+          <div class="detail-card reveal">
+            <div class="label">Current Role</div>
+            <!-- <div class="value">President — NexCell</div> -->
+            <div class="value">Member — NexCell</div>
+            <div class="sub">Entrepreneurship Club, Mirai School of Technology</div>
+          </div>
+          <div class="detail-card reveal">
+            <div class="label">Competitive Programming</div>
+            <div class="value">CodeChef Rating: ~1187</div>
+            <div class="sub">Goal: 2500 · Primary language: C++</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-interests reveal">
+        <h3>What I'm interested in</h3>
+        <div class="interest-tags">
+          <span class="interest-tag">Artificial Intelligence</span>
+          <span class="interest-tag">Multi-Agent Systems</span>
+          <span class="interest-tag">Distributed Computing</span>
+          <span class="interest-tag">Startup Building</span>
+          <span class="interest-tag">Product Design</span>
+          <span class="interest-tag">System Architecture</span>
+          <span class="interest-tag">Edge Computing</span>
+          <span class="interest-tag">VR Development</span>
+          <span class="interest-tag">Automation</span>
+          <span class="interest-tag">3D Environments</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ============================================================
+       PROJECTS
+       ============================================================ -->
+  <section id="projects">
+    <div class="container">
+      <div class="projects-header reveal">
+        <div class="section-head" style="margin-bottom: 0;">
+          <span class="kicker">Selected work</span>
+          <h2>Things I've built.</h2>
+        </div>
+        <span class="hint">Drag to explore →</span>
+      </div>
+    </div>
+
+    <div class="carousel-wrap" id="carousel-wrap">
+      <div class="carousel-track" id="carousel-track">
+
+        <!-- Project 1: NexCell Platform -->
+        <div class="project-card reveal">
+          <div class="card-header">
+            <div class="card-dots"><span></span><span></span><span></span></div>
+            <span class="card-title">nexcell-platform</span>
+          </div>
+          <div class="card-body">
+            <h3>NexCell Platform</h3>
+            <p>A full-stack entrepreneurship club management system with digital wallets, 
+              role-based access, event management, and financial workflows. My strongest 
+              production-grade project.</p>
+            <div class="card-tags">
+              <span class="card-tag">Next.js 15</span>
+              <span class="card-tag">TypeScript</span>
+              <span class="card-tag">PostgreSQL</span>
+              <span class="card-tag">Drizzle ORM</span>
+              <span class="card-tag">Redis</span>
+              <span class="card-tag">Vercel</span>
+            </div>
+            <ul class="card-features">
+              <li>Passwordless email OTP authentication</li>
+              <li>Mirai Bucks digital wallet system</li>
+              <li>Treasurer approval &amp; budget tracking</li>
+              <li>Admin dashboards &amp; audit logs</li>
+              <li>Participant / Member / Admin roles</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Project 2: Nytrixal -->
+        <div class="project-card reveal">
+          <div class="card-header">
+            <div class="card-dots"><span></span><span></span><span></span></div>
+            <span class="card-title">nytrixal</span>
+          </div>
+          <div class="card-body">
+            <h3>Nytrixal</h3>
+            <p>A decentralized edge-compute network concept that utilizes idle 
+              computational resources across devices. Rethinking how compute 
+              infrastructure is distributed and shared.</p>
+            <div class="card-tags">
+              <span class="card-tag">Edge Computing</span>
+              <span class="card-tag">Distributed Systems</span>
+              <span class="card-tag">AI Infrastructure</span>
+            </div>
+            <ul class="card-features">
+              <li>Distributed computing network design</li>
+              <li>Idle hardware resource utilization</li>
+              <li>Network orchestration layer</li>
+              <li>Branding &amp; identity development</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Project 3: Event Judging Platform -->
+        <div class="project-card reveal">
+          <div class="card-header">
+            <div class="card-dots"><span></span><span></span><span></span></div>
+            <span class="card-title">event-judge</span>
+          </div>
+          <div class="card-body">
+            <h3>Event Judging Platform</h3>
+            <p>A competition management platform for entrepreneurship events 
+              with real-time scoring, audience participation, and secure 
+              verification systems.</p>
+            <div class="card-tags">
+              <span class="card-tag">Full-Stack</span>
+              <span class="card-tag">OTP Verification</span>
+              <span class="card-tag">Real-Time</span>
+            </div>
+            <ul class="card-features">
+              <li>Judge portal with scoring rubrics</li>
+              <li>Admin panel for event control</li>
+              <li>Audience voting with OTP verification</li>
+              <li>Registration-based vote restriction</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Project 4: AI Chatbot -->
+        <div class="project-card reveal">
+          <div class="card-header">
+            <div class="card-dots"><span></span><span></span><span></span></div>
+            <span class="card-title">ai-chatbot</span>
+          </div>
+          <div class="card-body">
+            <h3>AI Chatbot System</h3>
+            <p>A self-trained AI chatbot built from scratch as part of ongoing 
+              experimentation with machine learning models and conversational 
+              AI architectures.</p>
+            <div class="card-tags">
+              <span class="card-tag">Python</span>
+              <span class="card-tag">Machine Learning</span>
+              <span class="card-tag">NLP</span>
+            </div>
+            <ul class="card-features">
+              <li>Custom-trained conversation model</li>
+              <li>Natural language understanding</li>
+              <li>Iterative training pipeline</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Project 5: Auth Migration -->
+        <div class="project-card reveal">
+          <div class="card-header">
+            <div class="card-dots"><span></span><span></span><span></span></div>
+            <span class="card-title">auth-migration</span>
+          </div>
+          <div class="card-body">
+            <h3>Auth Migration System</h3>
+            <p>A hybrid authentication architecture designed to migrate from 
+              passwordless OTP to password-based accounts while maintaining 
+              full backward compatibility.</p>
+            <div class="card-tags">
+              <span class="card-tag">Architecture</span>
+              <span class="card-tag">Security</span>
+              <span class="card-tag">Auth</span>
+            </div>
+            <ul class="card-features">
+              <li>Hybrid OTP + password authentication</li>
+              <li>Zero-downtime migration path</li>
+              <li>Backward-compatible session handling</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ============================================================
+       SKILLS
+       ============================================================ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Technical stack</span>
+        <h2>Tools I work with.</h2>
+      </div>
+
+      <div class="skills-grid reveal-stagger">
+
+        <div class="skill-category reveal">
+          <span class="cat-icon">⌘</span>
+          <h3>Languages</h3>
+          <div class="skill-item" style="--level:85%"><span class="name">C++</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:90%"><span class="name">Python</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:80%"><span class="name">TypeScript</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:82%"><span class="name">JavaScript</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:30%"><span class="name">Rust</span><div class="bar-wrap"><div class="bar"></div></div></div>
+        </div>
+
+        <div class="skill-category reveal">
+          <span class="cat-icon">◐</span>
+          <h3>Frontend</h3>
+          <div class="skill-item" style="--level:88%"><span class="name">Next.js 15</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:85%"><span class="name">React</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:80%"><span class="name">Tailwind CSS</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:75%"><span class="name">React Three Fiber</span><div class="bar-wrap"><div class="bar"></div></div></div>
+        </div>
+
+        <div class="skill-category reveal">
+          <span class="cat-icon">▦</span>
+          <h3>Backend</h3>
+          <div class="skill-item" style="--level:82%"><span class="name">PostgreSQL</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:80%"><span class="name">Node.js</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:78%"><span class="name">Express.js</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:82%"><span class="name">Drizzle ORM</span><div class="bar-wrap"><div class="bar"></div></div></div>
+        </div>
+
+        <div class="skill-category reveal">
+          <span class="cat-icon">☁</span>
+          <h3>Infrastructure</h3>
+          <div class="skill-item" style="--level:75%"><span class="name">AWS</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:88%"><span class="name">Vercel</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:72%"><span class="name">Upstash Redis</span><div class="bar-wrap"><div class="bar"></div></div></div>
+          <div class="skill-item" style="--level:70%"><span class="name">Cloudinary</span><div class="bar-wrap"><div class="bar"></div></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ============================================================
+       EXPERIENCE
+       ============================================================ -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Journey so far</span>
+        <h2>Experience &amp; leadership.</h2>
+      </div>
+
+      <div class="timeline reveal-stagger">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2026 — Present</div>
+          <!-- <h3>President — NexCell Entrepreneurship Club</h3> -->
+          <h3>Member — NexCell Entrepreneurship Club</h3>
+          <p class="timeline-org">Mirai School of Technology</p>
+          <p class="timeline-desc">
+            Active member in the entrepreneurship club — building technical infrastructure, 
+            managing events, designing internal platforms, and creating systems for 
+            member management, finances, and administration.
+          </p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Spring 2026</div>
+          <h3>Software Engineering Internship</h3>
+          <p class="timeline-desc">
+            Secured a software engineering internship, applying full-stack 
+            development skills and AI/ML knowledge in a professional environment.
+          </p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2026</div>
+          <h3>Event Organizer — "Scrap 2 Scale"</h3>
+          <p class="timeline-org">NexCell Entrepreneurship Club</p>
+          <p class="timeline-desc">
+            Organized a multi-campus entrepreneurship event, exploring strategies 
+            for budget scaling and cross-campus collaboration.
+          </p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025</div>
+          <h3>Event Organizer — "Founders Fire"</h3>
+          <p class="timeline-org">Inspiring Next Innovators</p>
+          <p class="timeline-desc">
+            Planned the full event lifecycle including visual direction, 
+            certificate design, and branding. Focused on inspiring early-stage 
+            student entrepreneurs.
+          </p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Ongoing</div>
+          <h3>Hackathon Competitor</h3>
+          <p class="timeline-desc">
+            Actively participating in Smart India Hackathon (SIH), ISRO Hackathon, 
+            and AI-focused competitions. Focus on feasible execution, technical 
+            differentiation, and winning strategy.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-statement reveal">
+          <div class="section-head" style="margin-bottom: 24px;">
+            <span class="kicker">Get in touch</span>
+            <h2>Let's build something together.</h2>
+          </div>
+          <p>
+            I'm always looking for collaborations, hackathon teams, 
+            startup opportunities, or just interesting conversations about 
+            technology and building things that matter.
+          </p>
+          <div class="social-links">
+            <a href="https://github.com/ayushkumarsingh" class="social-link" target="_blank" rel="noopener">
+              GitHub ↗
+            </a>
+            <a href="https://linkedin.com/in/ayushkumarsingh" class="social-link" target="_blank" rel="noopener">
+              LinkedIn ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="terminal" id="terminal">
+            <div class="terminal-header">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <span class="title">ayush@portfolio ~ %</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+              <div class="terminal-output" id="terminal-output">
+                <div class="t-line"><span class="prompt">$</span> <span class="cmd">whoami</span></div>
+                <div class="t-line"><span class="result">Ayush Kumar Singh — AI Engineer, Full-Stack Builder, Startup Founder</span></div>
+                <div class="t-line" style="margin-top: 6px;"><span class="prompt">$</span> <span class="cmd">cat interests.txt</span></div>
+                <div class="t-line"><span class="result">AI · ML · Multi-Agent Systems · Startups · Distributed Computing</span></div>
+                <div class="t-line" style="margin-top: 6px;"><span class="prompt">$</span> <span class="cmd">echo "Type 'help' for available commands"</span></div>
+              </div>
+              <div class="terminal-input-line">
+                <span class="prompt">$</span>
+                <input type="text" class="terminal-input" id="terminal-input" 
+                       placeholder="type a command..." autocomplete="off" spellcheck="false"
+                       aria-label="Terminal command input">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          &copy; 2026 Ayush Kumar Singh. Hand-crafted, not templated.
+        </div>
+        <div class="footer-right">
+          Built with care · Open the console for a surprise
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hextris Game Modal (Konami Secret) -->
+  <div class="game-modal" id="hextris-modal" role="dialog" aria-label="Hextris Arcade Game" aria-hidden="true">
+    <div class="game-modal-backdrop" id="game-backdrop"></div>
+    <div class="game-modal-container">
+      <div class="game-modal-header">
+        <div class="game-modal-title">
+          <span class="game-badge">ARCADE MODE</span>
+          <span class="game-name">HEXTRIS</span>
+        </div>
+        <div class="game-modal-controls">
+          <span class="game-controls-hint">Controls: ← → / A D to rotate · P to pause · ESC to exit</span>
+          <button class="game-modal-close" id="close-game-btn" aria-label="Close game">×</button>
+        </div>
+      </div>
+      <div class="game-iframe-wrap">
+        <iframe id="hextris-iframe" title="Hextris Arcade Game" src="about:blank"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
