@@ -20,6 +20,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="showcase.css">
 
   <script type="application/ld+json">
   {
@@ -129,7 +130,8 @@
         <h2>A first-year student building like a ten-year veteran.</h2>
       </div>
 
-      <div class="about-grid">
+      <div class="about-grid about-with-portrait">
+        <img class="about-portrait" src="portfolio-assets/ayush-portrait.avif" alt="" width="800" height="800" loading="lazy" decoding="async">
         <div class="reveal">
           <p class="about-statement">
             I'm a B.Tech student specializing in <em>AI &amp; Machine Learning</em>, 
@@ -191,101 +193,158 @@
   <!-- ============================================================
        PROJECTS
        ============================================================ -->
-  <section id="projects">
+  <section id="projects" aria-labelledby="projects-title">
     <div class="container">
       <div class="projects-header reveal">
-        <div class="section-head" style="margin-bottom: 0;">
+        <div class="section-head">
           <span class="kicker">Selected work</span>
-          <h2>Things I've built.</h2>
+          <h2 id="projects-title">Things I've built.</h2>
         </div>
-        <span class="hint">Drag to explore →</span>
+        <a class="showcase-skip" href="#more-projects">More projects</a>
       </div>
-    </div>
 
-    <div class="carousel-wrap" id="carousel-wrap">
-      <div class="carousel-track" id="carousel-track">
-
-        <!-- Project 1: NexCell Platform -->
-        <div class="project-card reveal">
-          <div class="card-header">
-            <div class="card-dots"><span></span><span></span><span></span></div>
-            <span class="card-title">nexcell-platform</span>
+      <div class="showcase-story" data-showcase>
+        <div class="showcase-gallery" aria-label="Project gallery">
+          <div class="showcase-strip" aria-hidden="true">
+            <span class="showcase-index" data-showcase-index>01 / 08</span>
+            <span class="showcase-progress"><span data-showcase-progress></span></span>
           </div>
-          <div class="card-body">
+          <div class="showcase-track" tabindex="0" aria-label="Project screenshots" data-showcase-track>
+            <figure class="showcase-slide" data-project-slide="0">
+              <div class="showcase-image"><img src="portfolio-assets/nivora.avif" alt="Nivora Health’s public booking homepage" loading="eager" decoding="async" draggable="false"></div>
+              <figcaption>Nivora Health <span>Clinic booking homepage</span></figcaption>
+            </figure>
+            <figure class="showcase-slide" data-project-slide="1">
+              <div class="showcase-image"><img src="portfolio-assets/prod.avif" alt="ProductScroll’s live homepage with its demonstration feed" loading="lazy" decoding="async" draggable="false"></div>
+              <figcaption>ProductScroll <span>Public demo · feed unavailable at capture</span></figcaption>
+            </figure>
+            <figure class="showcase-slide" data-project-slide="2">
+              <div class="showcase-image"><img src="portfolio-assets/nexcell.avif" alt="NexCell’s public sign-in screen" loading="lazy" decoding="async" draggable="false"></div>
+              <figcaption>NexCell Platform <span>Public sign-in</span></figcaption>
+            </figure>
+            <figure class="showcase-slide" data-project-slide="3">
+              <div class="showcase-image"><img src="portfolio-assets/nytrixal.avif" alt="Public ANTP decentralized compute sign-in" loading="lazy" decoding="async" draggable="false"></div>
+              <figcaption>Nytrixal <span>Public ANTP sign-in</span></figcaption>
+            </figure>
+            <figure class="showcase-slide" data-project-slide="4">
+              <div class="showcase-image"><img src="portfolio-assets/wishelier.avif" alt="Public template preview on Wishelier" loading="lazy" decoding="async" draggable="false"></div>
+              <figcaption>Wishelier <span>Birthday template preview</span></figcaption>
+            </figure>
+            <figure class="showcase-slide" data-project-slide="5">
+              <div class="showcase-image"><img src="portfolio-assets/random.avif" alt="Public MIRAI: Tactical Operations launch screen" loading="lazy" decoding="async" draggable="false"></div>
+              <figcaption>MIRAI: Tactical Operations <span>Public game launch screen</span></figcaption>
+            </figure>
+            <figure class="showcase-slide" data-project-slide="6">
+              <div class="showcase-image"><img src="portfolio-assets/judgehub.avif" alt="Public sign-in page with distinct Judge and Admin entry points" loading="lazy" decoding="async" draggable="false"></div>
+              <figcaption>JudgeHub <span>Public sign-in</span></figcaption>
+            </figure>
+            <figure class="showcase-slide" data-project-slide="7">
+              <div class="showcase-image"><img src="portfolio-assets/vana.avif" alt="Public home page of the V.A.N.A tourist safety prototype" loading="lazy" decoding="async" draggable="false"></div>
+              <figcaption>V.A.N.A <span>Tourist safety prototype</span></figcaption>
+            </figure>
+          </div>
+          <div class="showcase-controls" data-showcase-controls hidden>
+            <button type="button" data-showcase-prev aria-label="Previous project">Prev</button>
+            <label class="showcase-picker">
+              <span>Choose project</span>
+              <select aria-label="Choose project" data-showcase-select>
+                <option value="0">Nivora Health</option>
+                <option value="1">ProductScroll</option>
+                <option value="2">NexCell Platform</option>
+                <option value="3">Nytrixal</option>
+                <option value="4">Wishelier</option>
+                <option value="5">MIRAI: Tactical Operations</option>
+                <option value="6">JudgeHub</option>
+                <option value="7">V.A.N.A</option>
+              </select>
+            </label>
+            <button type="button" data-showcase-next aria-label="Next project">Next</button>
+          </div>
+        </div>
+        <div class="showcase-chapters">
+          <article class="showcase-chapter" data-project-chapter="0" id="project-nivora">
+            <p class="showcase-kicker">Nivora Health <span>Live site</span></p>
+            <h3>Booking a clinic visit</h3>
+            <p class="showcase-description">Nivora Health helps patients find a doctor, book a clinic visit and check their place in the queue after arrival. The public directory lets patients filter by doctor or specialty, clinic and date. Two people may want the same slot and select it moments apart, so the booking flow has to account for availability changing during confirmation.</p>
+            <p class="showcase-takeaway"><strong>What I learned</strong> The directory should help someone find the right time. Confirmation is where the clinic needs to say whether that time is theirs, especially if availability changed while they were deciding.</p>
+            <div class="showcase-tags"><span>Scheduling</span><span>Concurrency</span></div>
+            <div class="showcase-links"><a href="https://nivora.ayushkumarsingh.in/" target="_blank" rel="noopener">Live site</a><a href="https://nivora.ayushkumarsingh.in/doctors" target="_blank" rel="noopener">Doctor directory</a></div>
+            <details class="showcase-details showcase-build"><summary>Build notes</summary><ul><li><strong>Show a useful next opening</strong><p>The directory lets patients start with whichever choice they already know, whether that is the doctor or specialty, the clinic or the date. Each doctor card shows the next opening so patients can compare options before opening a calendar.</p></li><li><strong>Carry the booking through to arrival</strong><p>The public flow describes a temporary hold during confirmation. The next stage starts when the patient checks in at reception and can see an estimated wait. Availability, confirmation and queue position each need a clear state in the interface.</p></li></ul></details>
+          </article>
+          <article class="showcase-chapter" data-project-chapter="1" id="project-prod">
+            <p class="showcase-kicker">Product discovery <span>Live demo</span></p>
+            <h3>ProductScroll</h3>
+            <p class="showcase-description">ProductScroll is a network for discovering what people are building. The public interface brings together a product feed, topic and builder discovery, a BuildRadar view and a short-form reels area. The deployment labels its content as demonstration data.</p>
+            <p class="showcase-takeaway"><strong>What I learned</strong> A discovery page can have a working layout and still leave its main job unfinished. The state of the feed deserves as much attention as the layout around it.</p>
+            <div class="showcase-tags"><span>Product discovery</span><span>Feed design</span></div>
+            <div class="showcase-links"><a href="https://prod.ayushkumarsingh.in/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/mayooreshmoodanwal/ProductScrollGemma" target="_blank" rel="noopener">Public repository</a></div>
+            <details class="showcase-details showcase-build"><summary>Build notes</summary><ul><li><strong>Support different ways to discover work</strong><p>ProductScroll gives visitors a feed to browse, search for something specific, and separate views for BuildRadar and short product reels. Following and saved items give visitors a way back to something they found earlier.</p></li><li><strong>Handle a feed that fails to load</strong><p>The published page could open even when its demo feed returned an error. The feed needs distinct states so visitors can tell when it is still loading, when it has nothing to show and when it is unavailable.</p></li></ul></details>
+          </article>
+          <article class="showcase-chapter" data-project-chapter="2" id="project-nexcell">
+            <p class="showcase-kicker">Full-stack engineering <span>Club platform</span></p>
             <h3>NexCell Platform</h3>
-            <p>A full-stack entrepreneurship club management system with digital wallets, 
-              role-based access, event management, and financial workflows. My strongest 
-              production-grade project.</p>
-            <div class="card-tags">
-              <span class="card-tag">Next.js 15</span>
-              <span class="card-tag">TypeScript</span>
-              <span class="card-tag">PostgreSQL</span>
-              <span class="card-tag">Drizzle ORM</span>
-              <span class="card-tag">Redis</span>
-              <span class="card-tag">Vercel</span>
-            </div>
-            <ul class="card-features">
-              <li>Passwordless email OTP authentication</li>
-              <li>Mirai Bucks digital wallet system</li>
-              <li>Treasurer approval &amp; budget tracking</li>
-              <li>Admin dashboards &amp; audit logs</li>
-              <li>Participant / Member / Admin roles</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Project 2: Nytrixal -->
-        <div class="project-card reveal">
-          <div class="card-header">
-            <div class="card-dots"><span></span><span></span><span></span></div>
-            <span class="card-title">nytrixal</span>
-          </div>
-          <div class="card-body">
+            <p class="showcase-description">NexCell needed one place to register people for events and keep track of club operations. Ayush built the platform, bringing event registration, permissions and financial approvals into the same system.</p>
+            <p class="showcase-takeaway"><strong>What I learned</strong> A wallet balance tells the club what it can spend. The request and approval records explain how it got there, which matters when someone needs to reconcile an expense later.</p>
+            <div class="showcase-tags"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Redis</span></div>
+            <div class="showcase-links"><a href="https://nex-cell.vercel.app/" target="_blank" rel="noopener">Live sign-in</a><a href="https://github.com/mayooreshmoodanwal/nex-cell" target="_blank" rel="noopener">Source</a></div>
+            <details class="showcase-details"><summary>Project features</summary><ul><li>Passwordless email OTP authentication</li><li>Mirai Bucks digital wallet</li><li>Treasurer approval and budget tracking</li><li>Admin dashboards and audit logs</li><li>Participant, member and admin roles</li></ul></details>
+            <details class="showcase-details showcase-build"><summary>Build notes</summary><ul><li><strong>Decide who can do what</strong><p>Email codes establish who signed in. Role checks then determine whether that person can register for an event, submit a payment request or approve it. The same account can use both event and finance workflows.</p></li><li><strong>Make spending traceable</strong><p>A member submits a request, the treasurer reviews it and approved spending reaches the ledger. PostgreSQL and Drizzle connect the records behind requests, wallet balances and the audit history.</p></li></ul></details>
+          </article>
+          <article class="showcase-chapter" data-project-chapter="3" id="project-nytrixal">
+            <p class="showcase-kicker">Distributed systems <span>Prototype</span></p>
             <h3>Nytrixal</h3>
-            <p>A decentralized edge-compute network concept that utilizes idle 
-              computational resources across devices. Rethinking how compute 
-              infrastructure is distributed and shared.</p>
-            <div class="card-tags">
-              <span class="card-tag">Edge Computing</span>
-              <span class="card-tag">Distributed Systems</span>
-              <span class="card-tag">AI Infrastructure</span>
-            </div>
-            <ul class="card-features">
-              <li>Distributed computing network design</li>
-              <li>Idle hardware resource utilization</li>
-              <li>Network orchestration layer</li>
-              <li>Branding &amp; identity development</li>
-            </ul>
-          </div>
+            <p class="showcase-description">Ayush’s profile describes Nytrixal as a distributed compute prototype for AI workloads. His work included Node.js and WebSocket orchestration, isolated edge workers, scheduling and workload validation. The public ANTP sign-in is the entry point for the decentralized compute dashboard.</p>
+            <p class="showcase-takeaway"><strong>What I learned</strong> A fast worker helps only while it is available. A useful scheduling policy has to explain what happens to a job after the device running it drops out.</p>
+            <div class="showcase-tags"><span>Node.js</span><span>WebSockets</span><span>Rust</span><span>WebAssembly</span></div>
+            <div class="showcase-links"><a href="https://antp.ayushkumarsingh.in/" target="_blank" rel="noopener">Live ANTP sign-in</a><a href="https://github.com/mayooreshmoodanwal" target="_blank" rel="noopener">Project description</a></div>
+            <details class="showcase-details"><summary>Project features</summary><ul><li>Distributed compute across idle hardware</li><li>Network orchestration</li><li>Branding and identity development</li></ul></details>
+            <details class="showcase-details showcase-build"><summary>Build notes</summary><ul><li><strong>Match each job to an available device</strong><p>The Node.js coordinator uses WebSockets to communicate with edge workers. A scheduling decision depends on what capacity each device reports and whether it is available when the job arrives.</p></li><li><strong>Give workers a way to recover</strong><p>The prototype work included isolated execution, workload validation, model caching and cloud fallback. Once a coordinator assigns a job, it still needs to account for the worker going offline and whether it can dispatch the work again.</p></li></ul></details>
+          </article>
+          <article class="showcase-chapter" data-project-chapter="4" id="project-wishelier">
+            <p class="showcase-kicker">Creative product <span>Live site</span></p>
+            <h3>Wishelier</h3>
+            <p class="showcase-description">Wishelier turns photos, messages and music into a shareable birthday site. Its public preview lets visitors choose among celebration templates and explore 3D interactions such as a candle and a memory gallery.</p>
+            <p class="showcase-takeaway"><strong>What I learned</strong> The editor needs to help someone finish a gift. The published page can slow down and give the recipient a moment to discover what was made for them.</p>
+            <div class="showcase-tags"><span>Next.js</span><span>Creative development</span></div>
+            <div class="showcase-links"><a href="https://wishelier.in/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/mayooreshmoodanwal/Wishelier" target="_blank" rel="noopener">Source</a></div>
+            <details class="showcase-details showcase-build"><summary>Build notes</summary><ul><li><strong>Design for the sender and the recipient</strong><p>The sender picks a theme and adds photos, music and a message. The recipient opens a finished page, where a candle or memory gallery can reveal those details at a different pace from the editor.</p></li><li><strong>Turn personal media into a shareable page</strong><p>A template has to make room for someone else’s photos and words. Once those details are in place, the published link opens the personalized version for the recipient.</p></li></ul></details>
+          </article>
+          <article class="showcase-chapter" data-project-chapter="5" id="project-mirai">
+            <p class="showcase-kicker">Adaptive game systems <span>Public game build</span></p>
+            <h3>MIRAI: Tactical Operations</h3>
+            <p class="showcase-description">The public MIRAI build describes a World Director that observes play and adapts tactical conditions. Ayush’s GitHub profile describes related work modeling player movement, combat and exploration to adapt encounters.</p>
+            <p class="showcase-takeaway"><strong>What I learned</strong> Adaptation becomes noticeable when a change in the world feels connected to something the player did. Choosing what to observe is as important as choosing what can change.</p>
+            <div class="showcase-tags"><span>Player modeling</span><span>Real-time systems</span></div>
+            <div class="showcase-links"><a href="https://random.wishelier.in/" target="_blank" rel="noopener">Live prototype</a><a href="https://github.com/mayooreshmoodanwal" target="_blank" rel="noopener">Project description</a></div>
+            <details class="showcase-details showcase-build"><summary>Build notes</summary><ul><li><strong>Choose signals the game already has</strong><p>Movement, combat, exploration and ability use give the player model a record of what happened. The design work is deciding which actions are meaningful enough for the World Director to respond to.</p></li><li><strong>Set the boundaries of adaptation</strong><p>The World Director uses those observations to vary encounters and tactical conditions. That creates a loop where a player’s actions change the next situation they encounter.</p></li></ul></details>
+          </article>
+          <article class="showcase-chapter" data-project-chapter="6" id="project-judgehub">
+            <p class="showcase-kicker">Event software <span>Public sign-in</span></p>
+            <h3>JudgeHub</h3>
+            <p class="showcase-description">JudgeHub brings audience voting, criteria-based judging and event administration into the same event platform. The public deployment exposes separate entry points for audience, judge and administrator.</p>
+            <p class="showcase-takeaway"><strong>What I learned</strong> For a live event, timing is part of the rules. Opening or closing a voting window changes what participants can do, and the standings need to make sense on either side of that change.</p>
+            <div class="showcase-tags"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span></div>
+            <div class="showcase-links"><a href="https://judge-eta.vercel.app/" target="_blank" rel="noopener">Live sign-in</a><a href="https://github.com/mayooreshmoodanwal/judge" target="_blank" rel="noopener">Source</a></div>
+            <details class="showcase-details"><summary>Project features</summary><ul><li>Judge portal with scoring rubrics</li><li>Admin panel for event control</li><li>Audience voting with OTP verification</li><li>Registration-based vote restriction</li></ul></details>
+            <details class="showcase-details showcase-build"><summary>Build notes</summary><ul><li><strong>Give each participant a different job</strong><p>The audience votes during an open window, judges score teams against criteria and administrators set up the event. Those roles need different controls even though they are working with the same teams and standings.</p></li><li><strong>Keep track of changes during a live event</strong><p>Administrators can configure voting windows and scores. The repository documents audit logging, which gives the event a record of changes when the team needs to review how a result came together.</p></li></ul></details>
+          </article>
+          <article class="showcase-chapter" data-project-chapter="7" id="project-vana">
+            <p class="showcase-kicker">Resilient systems <span>Hackathon team prototype</span></p>
+            <h3>V.A.N.A</h3>
+            <p class="showcase-description">Vigilant Assistance for NER Areas was built as a team hackathon project. The public interface presents safety maps and a staged SOS concept for travel in Northeast India. Individual team responsibilities and live dispatch integrations remain unconfirmed.</p>
+            <p class="showcase-takeaway"><strong>What I learned</strong> The most important part of an SOS screen is knowing what happened after pressing it. A weak connection can make the difference between starting a report and delivering one.</p>
+            <div class="showcase-tags"><span>Geofencing</span><span>WebSockets</span></div>
+            <div class="showcase-links"><a href="https://internal-sih-2026-web.vercel.app/" target="_blank" rel="noopener">Live prototype</a><a href="https://github.com/mayooreshmoodanwal/InternalSIH2026" target="_blank" rel="noopener">Source</a></div>
+            <details class="showcase-details showcase-build"><summary>Build notes</summary><ul><li><strong>Surface the risk before a signal drops</strong><p>The prototype pairs a safety map with warnings about designated low-connectivity areas. That gives travelers a chance to orient themselves before reaching a place where they may have difficulty getting online.</p></li><li><strong>Plan several ways to send a report</strong><p>The proposed SOS flow uses an internet connection when one is available and considers SMS or a nearby relay as alternatives. Each route raises a separate interface question about whether the report is still pending or has been delivered.</p></li></ul></details>
+          </article>
         </div>
+      </div>
 
-        <!-- Project 3: Event Judging Platform -->
-        <div class="project-card reveal">
-          <div class="card-header">
-            <div class="card-dots"><span></span><span></span><span></span></div>
-            <span class="card-title">event-judge</span>
-          </div>
-          <div class="card-body">
-            <h3>Event Judging Platform</h3>
-            <p>A competition management platform for entrepreneurship events 
-              with real-time scoring, audience participation, and secure 
-              verification systems.</p>
-            <div class="card-tags">
-              <span class="card-tag">Full-Stack</span>
-              <span class="card-tag">OTP Verification</span>
-              <span class="card-tag">Real-Time</span>
-            </div>
-            <ul class="card-features">
-              <li>Judge portal with scoring rubrics</li>
-              <li>Admin panel for event control</li>
-              <li>Audience voting with OTP verification</li>
-              <li>Registration-based vote restriction</li>
-            </ul>
-          </div>
-        </div>
-
+      <div class="showcase-more" id="more-projects">
+        <div class="section-head reveal"><h3>More projects</h3></div>
+        <div class="showcase-extra-grid">
         <!-- Project 4: AI Chatbot -->
-        <div class="project-card reveal">
+        <div class="project-card showcase-extra">
           <div class="card-header">
             <div class="card-dots"><span></span><span></span><span></span></div>
             <span class="card-title">ai-chatbot</span>
@@ -309,7 +368,7 @@
         </div>
 
         <!-- Project 5: Auth Migration -->
-        <div class="project-card reveal">
+        <div class="project-card showcase-extra">
           <div class="card-header">
             <div class="card-dots"><span></span><span></span><span></span></div>
             <span class="card-title">auth-migration</span>
@@ -332,6 +391,31 @@
           </div>
         </div>
 
+          <article class="project-card showcase-extra">
+            <div class="card-body">
+              <h3>ANTP / Watch Together</h3>
+              <p>Shared video playback with room codes, video calls and reactions.</p>
+              <div class="showcase-tags"><span>Next.js</span><span>WebRTC</span><span>Socket.IO</span></div>
+              <div class="showcase-links"><a href="https://github.com/mayooreshmoodanwal/watchtogether" target="_blank" rel="noopener">Source</a></div>
+            </div>
+          </article>
+          <article class="project-card showcase-extra">
+            <div class="card-body">
+              <h3>MCP Chef</h3>
+              <p>An MCP experiment in generating and checking solutions for practice problems.</p>
+              <div class="showcase-tags"><span>Python</span><span>MCP</span><span>Docker</span></div>
+              <div class="showcase-links"><a href="https://github.com/mayooreshmoodanwal/MCP_Chef" target="_blank" rel="noopener">Source</a></div>
+            </div>
+          </article>
+          <article class="project-card showcase-extra">
+            <div class="card-body">
+              <h3>Pelagic</h3>
+              <p>An oil-spill investigation concept combining satellite imagery, vessel tracks and drift modeling.</p>
+              <div class="showcase-tags"><span>Python</span><span>PostGIS</span></div>
+              <div class="showcase-links"><a href="https://github.com/mayooreshmoodanwal" target="_blank" rel="noopener">Project description</a></div>
+            </div>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -461,6 +545,33 @@
           </p>
         </div>
       </div>
+      <div class="portfolio-achievements" aria-labelledby="achievements-title">
+        <div class="section-head reveal">
+          <h3 id="achievements-title">Achievements</h3>
+        </div>
+        <div class="timeline reveal-stagger">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Second runner-up</div>
+            <h3>Hacktoberfest</h3>
+            <p class="timeline-org">Team Quantix · Microsoft’s Gurugram office</p>
+            <p class="timeline-desc">Presented Prodgram with Divyansh Agarwal and Udit Agarwal at the Hacktoberfest event held in collaboration with Major League Hacking.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Top 20</div>
+            <h3>CARS24 CAR-A-THON 2026</h3>
+            <p class="timeline-org">Team SonicVortex · Solution Deep Dive</p>
+            <p class="timeline-desc">Advanced with Divyansh Agarwal and Udit Agarwal. Our concept combined robotics and real-time control for waterless cleaning, with a target of 24 seconds.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Event participant</div>
+            <h3>AWS Future Builders</h3>
+            <p class="timeline-desc">Attended sessions on how teams use AWS and won prizes during the event activities.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -556,5 +667,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script src="showcase.js" defer></script>
 </body>
 </html>
