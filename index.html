@@ -89,9 +89,13 @@
 
     <div class="art-layer art-hero" aria-hidden="true">
       <div class="art-hero-parallax" data-hero-parallax>
-        <picture>
+        <picture class="art-img-dark">
           <source media="(max-width: 767px)" srcset="portfolio-assets/artwork/hero-landscape-mobile.webp">
           <img src="portfolio-assets/artwork/hero-landscape.webp" alt="" width="964" height="756" decoding="async" fetchpriority="high">
+        </picture>
+        <picture class="art-img-light">
+          <source media="(max-width: 767px)" srcset="portfolio-assets/artwork/hero-landscape-mobile-light.webp">
+          <img src="portfolio-assets/artwork/hero-landscape-light.webp" alt="" width="964" height="756" decoding="async" fetchpriority="high">
         </picture>
       </div>
     </div>
@@ -137,7 +141,8 @@
        ============================================================ -->
   <section id="about">
     <div class="art-layer art-about art-reveal" aria-hidden="true">
-      <img src="portfolio-assets/artwork/about-botanical.webp" alt="" width="632" height="724" loading="lazy" decoding="async">
+      <img class="art-img-dark" src="portfolio-assets/artwork/about-botanical.webp" alt="" width="632" height="724" loading="lazy" decoding="async">
+      <img class="art-img-light" src="portfolio-assets/artwork/about-botanical-light.webp" alt="" width="632" height="724" loading="lazy" decoding="async">
     </div>
     <div class="container">
       <div class="section-head reveal">
@@ -214,7 +219,8 @@
        ============================================================ -->
   <section id="projects" aria-labelledby="projects-title">
     <div class="art-layer art-projects art-reveal" aria-hidden="true">
-      <img src="portfolio-assets/artwork/projects-botanical-detail.webp" alt="" width="772" height="460" loading="lazy" decoding="async">
+      <img class="art-img-dark" src="portfolio-assets/artwork/projects-botanical-detail.webp" alt="" width="772" height="460" loading="lazy" decoding="async">
+      <img class="art-img-light" src="portfolio-assets/artwork/projects-botanical-detail-light.webp" alt="" width="772" height="460" loading="lazy" decoding="async">
     </div>
     <div class="container">
       <div class="projects-header reveal">
@@ -282,6 +288,10 @@
             </label>
             <button type="button" data-showcase-next aria-label="Next project">Next</button>
           </div>
+        </div>
+        <div class="art-layer art-projects-left art-reveal" aria-hidden="true">
+          <img class="art-img-dark" src="portfolio-assets/artwork/about-botanical.webp" alt="" width="632" height="724" loading="lazy" decoding="async">
+          <img class="art-img-light" src="portfolio-assets/artwork/about-botanical-light.webp" alt="" width="632" height="724" loading="lazy" decoding="async">
         </div>
         <div class="showcase-chapters">
           <article class="showcase-chapter" data-project-chapter="0" id="project-nivora">
@@ -437,6 +447,10 @@
               <div class="showcase-links"><a href="https://github.com/mayooreshmoodanwal" target="_blank" rel="noopener">Project description</a></div>
             </div>
           </article>
+          <div class="showcase-extra-art art-reveal" aria-hidden="true">
+            <img class="art-img-dark" src="portfolio-assets/artwork/about-botanical.webp" alt="" width="632" height="724" loading="lazy" decoding="async">
+            <img class="art-img-light" src="portfolio-assets/artwork/about-botanical-light.webp" alt="" width="632" height="724" loading="lazy" decoding="async">
+          </div>
         </div>
       </div>
     </div>
@@ -449,7 +463,8 @@
        ============================================================ -->
   <section id="skills">
     <div class="art-layer art-skills art-reveal" aria-hidden="true">
-      <img src="portfolio-assets/artwork/skills-organic-contours.webp" alt="" width="1080" height="608" loading="lazy" decoding="async">
+      <img class="art-img-dark" src="portfolio-assets/artwork/skills-organic-contours.webp" alt="" width="1080" height="608" loading="lazy" decoding="async">
+      <img class="art-img-light" src="portfolio-assets/artwork/skills-organic-contours-light.webp" alt="" width="1080" height="608" loading="lazy" decoding="async">
     </div>
     <div class="container">
       <div class="section-head reveal">
@@ -506,16 +521,18 @@
        EXPERIENCE
        ============================================================ -->
   <section id="experience">
-    <div class="art-layer art-experience art-reveal" aria-hidden="true">
-      <img src="portfolio-assets/artwork/experience-landscape.webp" alt="" width="1040" height="604" loading="lazy" decoding="async">
-    </div>
     <div class="container">
       <div class="section-head reveal">
         <span class="kicker">Journey so far</span>
         <h2>Experience &amp; leadership.</h2>
       </div>
 
-      <div class="timeline reveal-stagger">
+      <div class="experience-wrap">
+        <div class="art-layer art-experience art-reveal" aria-hidden="true">
+          <img class="art-img-dark" src="portfolio-assets/artwork/experience-landscape.webp" alt="" width="1040" height="604" loading="lazy" decoding="async">
+          <img class="art-img-light" src="portfolio-assets/artwork/experience-landscape-light.webp" alt="" width="1040" height="604" loading="lazy" decoding="async">
+        </div>
+        <div class="timeline reveal-stagger">
         <div class="timeline-item reveal">
           <div class="timeline-dot"></div>
           <div class="timeline-date">2026 — Present</div>
@@ -572,8 +589,13 @@
             differentiation, and winning strategy.
           </p>
         </div>
+        </div>
       </div>
       <div class="portfolio-achievements" aria-labelledby="achievements-title">
+        <div class="art-layer art-achievements art-reveal" aria-hidden="true">
+          <img class="art-img-dark" src="portfolio-assets/artwork/projects-botanical-detail.webp" alt="" width="772" height="460" loading="lazy" decoding="async">
+          <img class="art-img-light" src="portfolio-assets/artwork/projects-botanical-detail-light.webp" alt="" width="772" height="460" loading="lazy" decoding="async">
+        </div>
         <div class="section-head reveal">
           <h3 id="achievements-title">Achievements</h3>
         </div>
@@ -609,8 +631,9 @@
        CONTACT
        ============================================================ -->
   <section id="contact">
-    <div class="art-layer art-contact art-reveal" aria-hidden="true">
-      <img src="portfolio-assets/artwork/contact-horizon.webp" alt="" width="800" height="600" loading="lazy" decoding="async">
+    <div class="art-layer art-contact-sun art-reveal" aria-hidden="true">
+      <img class="art-img-dark" src="portfolio-assets/artwork/contact-sun.webp" alt="" width="720" height="243" loading="lazy" decoding="async">
+      <img class="art-img-light" src="portfolio-assets/artwork/contact-sun-light.webp" alt="" width="720" height="243" loading="lazy" decoding="async">
     </div>
     <div class="container">
       <div class="contact-grid">
@@ -665,6 +688,10 @@
        FOOTER
        ============================================================ -->
   <footer>
+    <div class="art-layer art-contact-sea art-reveal" aria-hidden="true">
+      <img class="art-img-dark" src="portfolio-assets/artwork/contact-sea.webp" alt="" width="720" height="234" loading="lazy" decoding="async">
+      <img class="art-img-light" src="portfolio-assets/artwork/contact-sea-light.webp" alt="" width="720" height="234" loading="lazy" decoding="async">
+    </div>
     <div class="container">
       <div class="footer-inner">
         <div class="footer-left">

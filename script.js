@@ -676,10 +676,6 @@
 
     function update() {
       rafId = 0;
-      if (document.documentElement.dataset.theme === 'light') {
-        layer.style.transform = '';
-        return;
-      }
       curX += (targetX - curX) * 0.08;
       curY += (targetY - curY) * 0.08;
       layer.style.transform = `translate3d(${curX.toFixed(2)}px, ${(curY + scrollOffset).toFixed(2)}px, 0)`;
