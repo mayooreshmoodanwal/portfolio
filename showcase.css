@@ -4,12 +4,11 @@
 #about .about-with-portrait {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: clamp(2rem, 4.5vw, 3.5rem);
+  gap: clamp(1.75rem, 4vw, 3rem);
   align-items: start;
 }
 
 #about .about-lead {
-  container: about-lead / inline-size;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: clamp(1.25rem, 3vw, 2.5rem);
@@ -17,14 +16,13 @@
 }
 
 #about .about-portrait-frame {
-  width: clamp(8.25rem, 28vw, 11.5rem);
-  aspect-ratio: 1 / 1;
+  width: min(100%, 13rem);
+  height: 13rem;
   margin: 0;
-  border-radius: var(--radius);
-  border: 1px solid var(--line-h);
-  background: var(--card);
   overflow: hidden;
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+  justify-self: start;
+  -webkit-mask-image: radial-gradient(circle at 50% 45%, #000 38%, rgba(0, 0, 0, 0.45) 70%, transparent 98%);
+  mask-image: radial-gradient(circle at 50% 45%, #000 38%, rgba(0, 0, 0, 0.45) 70%, transparent 98%);
 }
 
 #about .about-portrait {
@@ -33,12 +31,17 @@
   height: 100%;
   object-fit: cover;
   object-position: center 22%;
-  filter: grayscale(100%) contrast(1.04);
-  transition: filter 0.45s var(--ease-out), transform 0.6s var(--ease-out);
+  filter: grayscale(100%) contrast(1.02);
+  opacity: 0.58;
+  transition: filter 0.45s var(--ease-out), opacity 0.45s var(--ease-out), transform 0.6s var(--ease-out);
+}
+
+[data-theme="light"] #about .about-portrait {
+  opacity: 0.42;
 }
 
 #about .about-portrait-frame:hover .about-portrait {
-  filter: grayscale(20%) contrast(1.02);
+  opacity: 0.78;
   transform: scale(1.02);
 }
 
@@ -47,13 +50,13 @@
 }
 
 #about .about-statement {
-  font-size: clamp(1.3rem, 1rem + 1.4vw, 2.05rem);
-  line-height: 1.28;
+  font-size: clamp(1.25rem, 1rem + 1.25vw, 1.85rem);
+  line-height: 1.3;
 }
 
 #about .about-statement-sub {
-  margin-top: 1.25rem;
-  font-size: clamp(0.98rem, 0.9rem + 0.45vw, 1.22rem);
+  margin-top: 1.1rem;
+  font-size: clamp(0.96rem, 0.9rem + 0.35vw, 1.12rem);
   line-height: 1.6;
   color: var(--text-2);
 }
@@ -70,20 +73,23 @@
   }
 }
 
-@container about-lead (inline-size >= 560px) {
+@media (min-width: 820px) {
+  #about .about-with-portrait {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   #about .about-lead {
-    grid-template-columns: minmax(9.5rem, 12.25rem) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
   }
 
   #about .about-portrait-frame {
     width: 100%;
-    aspect-ratio: 5 / 6;
-  }
-}
-
-@media (min-width: 860px) {
-  #about .about-with-portrait {
-    grid-template-columns: minmax(0, 1fr);
+    max-width: 24rem;
+    height: clamp(18rem, 28vw, 23.5rem);
+    justify-self: end;
+    -webkit-mask-image: radial-gradient(ellipse 74% 82% at 56% 46%, #000 36%, rgba(0, 0, 0, 0.45) 68%, transparent 98%);
+    mask-image: radial-gradient(ellipse 74% 82% at 56% 46%, #000 36%, rgba(0, 0, 0, 0.45) 68%, transparent 98%);
   }
 }
 
@@ -733,7 +739,6 @@
   color: var(--accent);
 }
 
-[data-theme="light"] .showcase-gallery,
-[data-theme="light"] #about .about-portrait-frame {
+[data-theme="light"] .showcase-gallery {
   box-shadow: 0 18px 40px rgba(26, 26, 31, 0.08);
 }
