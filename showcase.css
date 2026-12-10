@@ -153,6 +153,7 @@
 }
 
 .showcase-left {
+  position: relative;
   min-width: 0;
 }
 
@@ -164,6 +165,8 @@
 }
 
 .showcase-gallery {
+  position: relative;
+  z-index: 2;
   min-width: 0;
   margin-top: 0.2rem;
   background: var(--bg-2);
@@ -609,7 +612,7 @@
 
 /* ---------- MORE PROJECTS ---------- */
 .showcase-more {
-  margin-top: clamp(2.5rem, 5vw, 5rem);
+  margin-top: clamp(3.5rem, 13vh, 10.5rem);
   scroll-margin-top: var(--showcase-stick, 5.75rem);
 }
 
@@ -703,6 +706,10 @@
 
   .showcase-picker span {
     display: none;
+  }
+
+  .showcase-more {
+    margin-top: 2.5rem;
   }
 }
 

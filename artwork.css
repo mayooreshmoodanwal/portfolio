@@ -120,7 +120,11 @@ html:not([data-theme="light"]) .art-img-light {
 }
 
 .art-projects-sticky {
-  margin-top: 0.9rem;
+  position: absolute;
+  left: calc(-1 * clamp(2.25rem, 6.2vw, 8.5rem));
+  right: -0.75rem;
+  bottom: calc(-1 * clamp(6.5rem, 14vh, 9.5rem));
+  z-index: 1;
   pointer-events: none;
   user-select: none;
   -webkit-user-select: none;
@@ -129,10 +133,10 @@ html:not([data-theme="light"]) .art-img-light {
 .art-projects-sticky img {
   display: block;
   width: 100%;
-  max-height: clamp(7.5rem, 20vh, 13rem);
+  height: auto;
+  max-height: none;
   object-fit: contain;
-  object-position: left bottom;
-  opacity: 0.68;
+  opacity: 0.72;
 }
 
 [data-theme="light"] .art-projects-sticky img {
