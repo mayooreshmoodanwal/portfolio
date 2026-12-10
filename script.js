@@ -218,7 +218,7 @@
     document.addEventListener('mouseup', () => cursor.classList.remove('click'));
 
     // Hover detection
-    const hoverTargets = 'a, button, .project-card, .detail-card, .skill-category, .interest-tag, .hero-tag, .social-link, .btn, .theme-toggle';
+    const hoverTargets = 'a, button, select, summary, .project-card, .detail-card, .skill-category, .interest-tag, .hero-tag, .social-link, .btn, .theme-toggle';
     document.addEventListener('mouseover', (e) => {
       if (e.target.closest(hoverTargets)) cursor.classList.add('hover');
     });
