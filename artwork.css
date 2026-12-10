@@ -121,9 +121,10 @@ html:not([data-theme="light"]) .art-img-light {
 
 .art-projects-sticky {
   position: absolute;
-  left: calc(-1 * clamp(2.25rem, 6.2vw, 8.5rem));
-  right: -0.75rem;
-  bottom: calc(-1 * clamp(6.5rem, 14vh, 9.5rem));
+  top: -0.75rem;
+  bottom: calc(-1 * clamp(5.5rem, 12vh, 7.5rem));
+  left: calc(-1 * clamp(2.5rem, 7vw, 9.5rem));
+  right: -1rem;
   z-index: 1;
   pointer-events: none;
   user-select: none;
@@ -133,10 +134,11 @@ html:not([data-theme="light"]) .art-img-light {
 .art-projects-sticky img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
   max-height: none;
-  object-fit: contain;
-  opacity: 0.72;
+  object-fit: cover;
+  object-position: left bottom;
+  opacity: 0.74;
 }
 
 [data-theme="light"] .art-projects-sticky img {
@@ -195,31 +197,45 @@ html:not([data-theme="light"]) .art-img-light {
 }
 
 .art-experience {
-  right: 0;
-  top: 26%;
-  width: clamp(20rem, 37vw, 31rem);
+  top: -2rem;
+  bottom: -1.5rem;
+  left: 0;
+  right: calc(-1 * clamp(20px, 4vw, 56px));
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.14) 32%, rgba(0, 0, 0, 0.72) 66%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.14) 32%, rgba(0, 0, 0, 0.72) 66%, #000 100%);
 }
 
 .art-experience img {
-  opacity: 0.56;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 72% center;
+  opacity: 0.78;
 }
 
 [data-theme="light"] .art-experience img {
-  opacity: 0.62;
+  opacity: 0.72;
 }
 
 .art-achievements {
-  right: 0;
-  top: 18%;
-  width: clamp(17rem, 34vw, 27rem);
+  top: 0;
+  bottom: -1rem;
+  left: 0;
+  right: calc(-1 * clamp(20px, 4vw, 56px));
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.14) 34%, rgba(0, 0, 0, 0.78) 68%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.14) 34%, rgba(0, 0, 0, 0.78) 68%, #000 100%);
 }
 
 .art-achievements img {
-  opacity: 0.7;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 75% center;
+  opacity: 0.85;
 }
 
 [data-theme="light"] .art-achievements img {
-  opacity: 0.74;
+  opacity: 0.78;
 }
 
 /* ---------- 6. CONTACT & FOOTER — HORIZON PARTITIONED BY FOOTER BORDER ---------- */
@@ -269,44 +285,22 @@ html:not([data-theme="light"]) .art-img-light {
     opacity: 0.74;
   }
 
-  .art-experience {
-    width: clamp(16rem, 34vw, 22rem);
-  }
-
   .art-experience img {
-    opacity: 0.34;
-  }
-
-  .art-achievements {
-    width: clamp(12rem, 26vw, 17rem);
+    opacity: 0.54;
   }
 
   .art-achievements img {
-    opacity: 0.32;
+    opacity: 0.58;
   }
 }
 
 @media (max-width: 900px) {
-  .art-experience {
-    top: auto;
-    bottom: 0.5rem;
-    transform: none;
-    width: 17rem;
-  }
-
   .art-experience img {
-    opacity: 0.24;
-  }
-
-  .art-achievements {
-    top: auto;
-    bottom: 0;
-    transform: none;
-    width: 14rem;
+    opacity: 0.36;
   }
 
   .art-achievements img {
-    opacity: 0.24;
+    opacity: 0.4;
   }
 }
 
