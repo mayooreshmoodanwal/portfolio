@@ -152,6 +152,17 @@
   gap: clamp(1.75rem, 5vw, 4.5rem);
 }
 
+.showcase-left {
+  min-width: 0;
+}
+
+.showcase-story.is-enhanced .showcase-left {
+  position: sticky;
+  top: var(--showcase-stick);
+  z-index: 2;
+  align-self: start;
+}
+
 .showcase-gallery {
   min-width: 0;
   margin-top: 0.2rem;
@@ -160,12 +171,6 @@
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: 0 18px 40px rgba(20, 12, 15, 0.28);
-}
-
-.showcase-story.is-enhanced .showcase-gallery {
-  position: sticky;
-  top: var(--showcase-stick);
-  z-index: 2;
 }
 
 .showcase-strip {
@@ -638,6 +643,10 @@
     --showcase-stick: 4.25rem;
   }
 
+  .showcase-story.is-enhanced .showcase-left {
+    display: contents;
+  }
+
   .showcase-story.is-enhanced .showcase-gallery {
     position: sticky;
     top: var(--showcase-stick);
@@ -717,6 +726,7 @@
 }
 
 @media (max-height: 500px) and (orientation: landscape) {
+  .showcase-story.is-enhanced .showcase-left,
   .showcase-story.is-enhanced .showcase-gallery {
     position: static;
   }
