@@ -141,7 +141,7 @@
 .showcase-skip:hover {
   border-color: var(--accent);
   color: var(--accent-h);
-  background: rgba(196, 93, 44, 0.08);
+  background: var(--accent-soft);
 }
 
 .showcase-story {
@@ -159,7 +159,7 @@
   border: 1px solid var(--line-h);
   border-radius: var(--radius);
   overflow: hidden;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 18px 40px rgba(20, 12, 15, 0.28);
 }
 
 .showcase-story.is-enhanced .showcase-gallery {
@@ -250,10 +250,13 @@
   place-items: center;
   width: 100%;
   aspect-ratio: 16 / 10;
-  background: var(--bg);
+  background: var(--bg-deep);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   overflow: hidden;
+}
+[data-theme="light"] .showcase-image {
+  background: var(--bg);
 }
 
 .showcase-image img {
@@ -310,7 +313,7 @@
 .showcase-controls button:hover:not(:disabled) {
   border-color: var(--accent);
   color: var(--accent-h);
-  background: rgba(196, 93, 44, 0.08);
+  background: var(--accent-soft);
 }
 
 .showcase-controls button:disabled {
@@ -406,7 +409,7 @@
 
   .showcase-picker select option:hover,
   .showcase-picker select option:checked {
-    background: rgba(196, 93, 44, 0.14);
+    background: var(--accent-soft);
     color: var(--accent-h);
   }
 
@@ -476,10 +479,13 @@
 .showcase-takeaway {
   padding: 0.9rem 1.05rem;
   border-radius: var(--radius-sm);
-  background: var(--glass);
+  background: var(--card);
   border: 1px solid var(--line);
   font-size: 0.9rem;
   line-height: 1.6;
+}
+[data-theme="light"] .showcase-takeaway {
+  background: var(--glass);
 }
 
 .showcase-takeaway strong {
@@ -535,7 +541,7 @@
 .showcase-links a:hover {
   border-color: var(--accent);
   color: var(--accent-h);
-  background: rgba(196, 93, 44, 0.08);
+  background: var(--accent-soft);
 }
 
 .showcase-details {

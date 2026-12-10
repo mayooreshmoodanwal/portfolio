@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#21171B">
   <title>Ayush Kumar Singh — AI Engineer, Builder, Founder</title>
   <meta name="description" content="Portfolio of Ayush Kumar Singh. AI Engineer, Full-Stack Builder, and Startup Founder. Building technology that scales — from idea to infrastructure.">
   <meta name="author" content="Ayush Kumar Singh">
@@ -21,6 +23,7 @@
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="showcase.css">
+  <link rel="stylesheet" href="artwork.css">
 
   <script type="application/ld+json">
   {
@@ -84,6 +87,15 @@
   <section id="hero">
     <canvas id="hero-canvas" aria-hidden="true"></canvas>
 
+    <div class="art-layer art-hero" aria-hidden="true">
+      <div class="art-hero-parallax" data-hero-parallax>
+        <picture>
+          <source media="(max-width: 767px)" srcset="portfolio-assets/artwork/hero-landscape-mobile.webp">
+          <img src="portfolio-assets/artwork/hero-landscape.webp" alt="" width="964" height="756" decoding="async" fetchpriority="high">
+        </picture>
+      </div>
+    </div>
+
     <!-- Boot overlay (typed sequence) -->
     <div class="boot-overlay" id="boot-overlay">
       <div class="container">
@@ -124,6 +136,9 @@
        ABOUT
        ============================================================ -->
   <section id="about">
+    <div class="art-layer art-about art-reveal" aria-hidden="true">
+      <img src="portfolio-assets/artwork/about-botanical.webp" alt="" width="632" height="724" loading="lazy" decoding="async">
+    </div>
     <div class="container">
       <div class="section-head reveal">
         <span class="kicker">Who I am</span>
@@ -198,6 +213,9 @@
        PROJECTS
        ============================================================ -->
   <section id="projects" aria-labelledby="projects-title">
+    <div class="art-layer art-projects art-reveal" aria-hidden="true">
+      <img src="portfolio-assets/artwork/projects-botanical-detail.webp" alt="" width="772" height="460" loading="lazy" decoding="async">
+    </div>
     <div class="container">
       <div class="projects-header reveal">
         <div class="section-head">
@@ -430,6 +448,9 @@
        SKILLS
        ============================================================ -->
   <section id="skills">
+    <div class="art-layer art-skills art-reveal" aria-hidden="true">
+      <img src="portfolio-assets/artwork/skills-organic-contours.webp" alt="" width="1080" height="608" loading="lazy" decoding="async">
+    </div>
     <div class="container">
       <div class="section-head reveal">
         <span class="kicker">Technical stack</span>
@@ -485,6 +506,9 @@
        EXPERIENCE
        ============================================================ -->
   <section id="experience">
+    <div class="art-layer art-experience art-reveal" aria-hidden="true">
+      <img src="portfolio-assets/artwork/experience-landscape.webp" alt="" width="1040" height="604" loading="lazy" decoding="async">
+    </div>
     <div class="container">
       <div class="section-head reveal">
         <span class="kicker">Journey so far</span>
@@ -585,6 +609,9 @@
        CONTACT
        ============================================================ -->
   <section id="contact">
+    <div class="art-layer art-contact art-reveal" aria-hidden="true">
+      <img src="portfolio-assets/artwork/contact-horizon.webp" alt="" width="800" height="600" loading="lazy" decoding="async">
+    </div>
     <div class="container">
       <div class="contact-grid">
         <div class="contact-statement reveal">

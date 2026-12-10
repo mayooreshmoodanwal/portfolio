@@ -115,8 +115,9 @@
       ctx.clearRect(0, 0, w, h);
 
       const isDark = document.documentElement.dataset.theme !== 'light';
-      const dotColor = isDark ? '196,93,44' : '180,77,30';
-      const lineColor = isDark ? '232,226,214' : '26,26,31';
+      const dotColor = isDark ? '215,122,75' : '180,77,30';
+      const dotAltColor = isDark ? '168,93,66' : '180,77,30';
+      const lineColor = isDark ? '201,172,146' : '26,26,31';
       const connectDist = 120;
 
       for (let i = 0; i < particles.length; i++) {
@@ -148,7 +149,9 @@
         // Draw dot
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(${dotColor},${p.o})`;
+        const dotAlpha = isDark ? p.o * 0.65 : p.o;
+        const activeDot = (i % 3 === 0) ? dotAltColor : dotColor;
+        ctx.fillStyle = `rgba(${activeDot},${dotAlpha})`;
         ctx.fill();
 
         // Connect nearby
@@ -158,7 +161,7 @@
           const ddy = p.y - q.y;
           const d = Math.sqrt(ddx * ddx + ddy * ddy);
           if (d < connectDist) {
-            const alpha = (1 - d / connectDist) * 0.06;
+            const alpha = (1 - d / connectDist) * (isDark ? 0.042 : 0.06);
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(q.x, q.y);
@@ -238,7 +241,7 @@
 
   /* ---------- 4. SCROLL REVEALS ---------- */
   function initReveals() {
-    const reveals = $$('.reveal');
+    const reveals = $$('.reveal, .art-reveal');
     if (!reveals.length) return;
 
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -439,6 +442,10 @@
       $$('.toggle-icon').forEach(icon => {
         icon.textContent = t === 'light' ? '◑' : '☀';
       });
+      const themeMeta = $('meta[name="theme-color"]');
+      if (themeMeta) {
+        themeMeta.setAttribute('content', t === 'light' ? '#f4efe6' : '#21171B');
+      }
     }
   }
 
@@ -631,8 +638,8 @@
       document.body.style.transition = 'box-shadow 0.5s ease';
       document.body.style.boxShadow = 'inset 0 0 0 4px var(--accent), inset 0 0 60px rgba(196,93,44,0.15)';
       
-      console.log('%c🎉 KONAMI CODE ACTIVATED!', 'font:700 24px "Space Grotesk"; color:#c45d2c;');
-      console.log('%cLaunching Hextris Arcade...', 'font:400 13px "Inter"; color:#8a847a;');
+      console.log('%c🎉 KONAMI CODE ACTIVATED!', 'font:700 24px "Space Grotesk"; color:#D77A4B;');
+      console.log('%cLaunching Hextris Arcade...', 'font:400 13px "Inter"; color:#B5A39B;');
 
       openHextrisGame();
 
@@ -653,6 +660,55 @@
     }
   }
 
+  /* ---------- 13. SUBTLE HERO ARTWORK MOTION ---------- */
+  function initHeroArtworkMotion() {
+    const layer = $('[data-hero-parallax]');
+    if (!layer) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+
+    let scrollOffset = 0;
+    let targetX = 0;
+    let targetY = 0;
+    let curX = 0;
+    let curY = 0;
+    let rafId = 0;
+
+    function update() {
+      rafId = 0;
+      if (document.documentElement.dataset.theme === 'light') {
+        layer.style.transform = '';
+        return;
+      }
+      curX += (targetX - curX) * 0.08;
+      curY += (targetY - curY) * 0.08;
+      layer.style.transform = `translate3d(${curX.toFixed(2)}px, ${(curY + scrollOffset).toFixed(2)}px, 0)`;
+      if (Math.abs(targetX - curX) > 0.1 || Math.abs(targetY - curY) > 0.1) {
+        rafId = requestAnimationFrame(update);
+      }
+    }
+
+    function schedule() {
+      if (!rafId) rafId = requestAnimationFrame(update);
+    }
+
+    window.addEventListener('scroll', () => {
+      const y = Math.min(window.scrollY, window.innerHeight);
+      scrollOffset = y * 0.04;
+      schedule();
+    }, { passive: true });
+
+    if (window.matchMedia('(hover: hover)').matches) {
+      document.addEventListener('mousemove', (e) => {
+        const nx = (e.clientX / window.innerWidth) - 0.5;
+        const ny = (e.clientY / window.innerHeight) - 0.5;
+        targetX = nx * -10;
+        targetY = ny * -8;
+        schedule();
+      }, { passive: true });
+    }
+  }
+
   /* ---------- INIT ---------- */
   function init() {
     runBootSequence();
@@ -667,6 +723,7 @@
     initGameModalControls();
     initKonami();
     initLogoLink();
+    initHeroArtworkMotion();
   }
 
   if (document.readyState === 'loading') {
