@@ -479,11 +479,12 @@
         'Infrastructure: AWS, Vercel, Upstash Redis, Cloudinary',
       ],
       projects: () => [
-        '1. NexCell Platform — Full-stack club management system',
-        '2. Nytrixal — Decentralized edge-compute network',
-        '3. Event Judging — Competition management platform',
-        '4. AI Chatbot — Self-trained conversational AI',
-        '5. Auth Migration — Hybrid authentication architecture',
+        '1. Wishelier Compute — India-hosted Firecracker microVM infra for AI agents',
+        '2. Nivora Health — Clinic booking & queue platform',
+        '3. ProductScroll — Product discovery & builder feed',
+        '4. NexCell Platform — Full-stack club management system',
+        '5. Nytrixal — Decentralized edge-compute network',
+        '6. JudgeHub — Competition judging & voting platform',
       ],
       contact: () => [
         'GitHub:   github.com/ayushkumarsingh',

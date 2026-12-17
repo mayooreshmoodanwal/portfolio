@@ -206,7 +206,7 @@
   position: absolute;
   inset: 0;
   background: var(--accent);
-  transform: scaleX(var(--project-progress, 0.125));
+  transform: scaleX(var(--project-progress, 0.1111));
   transform-origin: left center;
   transition: transform 0.4s var(--ease-out);
 }
